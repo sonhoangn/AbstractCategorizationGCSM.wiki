@@ -1,10 +1,8 @@
-# Welcome to the Abstract Categorization and Session Assignment Tool Wiki!
+# Welcome!
 
-This tool is a Python program designed to streamline the process of academic conference management. It leverages the power of Google's Generative AI to automatically categorize research paper abstracts and assign them to thematic sessions.
+Welcome to the Abstract Categorization and Session Assignment Tool Wiki!
 
-This wiki provides a comprehensive guide to understanding, using, and developing for the application.
-
-## Wiki Pages
+# Wiki Pages
 
 Here is a list of pages to help you get started:
 
