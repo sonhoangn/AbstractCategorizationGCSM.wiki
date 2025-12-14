@@ -8,8 +8,8 @@ This wiki provides a comprehensive guide to understanding, using, and developing
 
 Here is a list of pages to help you get started:
 
-*   **[[Home|Home]]**: You are here! An overview of the project.
-*   **[[Features|Features]]**: A detailed breakdown of the application's capabilities.
-*   **[[Usage Guide|Usage Guide]]**: Step-by-step instructions on how to set up and run the application.
-*   **[[File Structure|File Structure]]**: An explanation of the key files and directories in the project.
-*   **[[Troubleshooting|Troubleshooting]]**: A guide to help users resolve common issues.
+*   **[[1. Introduction|1. Introduction]]**: An overview of the project.
+*   **[[2. Features|2. Features]]**: A detailed breakdown of the application's capabilities.
+*   **[[3. Usage Guide|3. Usage Guide]]**: Step-by-step instructions on how to set up and run the application.
+*   **[[4. File Structure|4. File Structure]]**: An explanation of the key files and directories in the project.
+*   **[[5. Troubleshooting|5. Troubleshooting]]**: A guide to help users resolve common issues.
