@@ -2,7 +2,7 @@
 
 Welcome to the Abstract Categorization and Session Assignment Tool Wiki!
 
-# Wiki Pages
+# Table of Contents
 
 Here is a list of pages to help you get started:
 
